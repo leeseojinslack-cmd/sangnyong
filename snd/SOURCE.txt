@@ -1,0 +1,3 @@
+blue_press_*.mp4 / blue_release.mp4
+출처: https://github.com/tplai/kbsim (src/assets/audio/mxblue) — Cherry MX Blue 녹음, MIT License (LICENSE_kbsim.txt)
+mp3 → mp4(AAC 128k) 변환
